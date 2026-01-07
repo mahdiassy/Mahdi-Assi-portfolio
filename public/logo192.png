@@ -1,0 +1,23 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient and rounded corners -->
+  <rect width="192" height="192" rx="32" fill="url(#gradient)"/>
+  
+  <!-- Code brackets decoration -->
+  <path d="M40 60 L50 60 L40 70 L40 80 L50 80" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none"/>
+  <path d="M152 60 L142 60 L152 70 L152 80 L142 80" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none"/>
+  
+  <!-- Main initials "MA" -->
+  <text x="96" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle" fill="white">MA</text>
+  
+  <!-- Subtitle -->
+  <text x="96" y="145" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="rgba(255,255,255,0.8)">TOP CODERS</text>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#6366F1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>

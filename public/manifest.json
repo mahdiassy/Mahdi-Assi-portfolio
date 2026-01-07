@@ -1,0 +1,20 @@
+{
+  "short_name": "Mahdi Assi",
+  "name": "Mahdi Assi - Portfolio - Founder of Top Coders",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1E40AF",
+  "background_color": "#1F2937"
+}
